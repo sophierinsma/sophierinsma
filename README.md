@@ -4,8 +4,8 @@
 
 ### 👩‍💻 About me
 
-- 🔭 I'm a freelance graphic designer learning to code
-- 🌱 I'm learning to code
+- 🔭 I'm a freelance graphic designer 
+- 🌱 Currently learning to code
 - ⚡ Fun fact: this page updates itself every day!
 
 <!-- STATS:START -->
