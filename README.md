@@ -4,15 +4,9 @@
 
 ### 👩‍💻 About me
 
-- 🔭 I'm working on websites and a point-of-sale system
+- 🔭 I'm a freelance graphic designer learning to code
 - 🌱 I'm learning to code
 - ⚡ Fun fact: this page updates itself every day!
-
-### 🛠️ Tools I use
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" alt="My tools">
-</p>
 
 <!-- STATS:START -->
 <p align="center"><img src="stats.svg" alt="My GitHub in numbers" width="100%"></p>
