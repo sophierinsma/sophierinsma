@@ -3,13 +3,15 @@
 </p>
 
 <!-- STATS:START -->
-<p align="center"><img src="stats.svg" alt="My GitHub in numbers" width="100%"></p>
+<p align="center"><img src="images/about.svg" alt="About me" width="100%"></p>
 
-### 🚀 What I've been working on
+<p align="center"><img src="images/stats.svg" alt="My GitHub in numbers" width="100%"></p>
 
-| Repository | Language | ⭐ | 🐛 | Updated |
-|---|---|:-:|:-:|---|
-| [**sophierinsma**](https://github.com/sophierinsma/sophierinsma) | <img src="https://img.shields.io/badge/-Python-3572A5?style=flat-square" alt="Python"> | 0 | 0 | just now |
+<p align="center"><img src="images/heading-repos.svg" alt="What I've been working on" width="100%"></p>
 
-<sub>🤖 Automatically updated on December 09, 2026 using the GitHub API</sub>
+<p align="center">
+<a href="https://github.com/sophierinsma/sophierinsma"><img src="images/repo-sophierinsma.svg" alt="sophierinsma" width="49%"></a>
+</p>
+
+<p align="center"><sub>🤖 Automatically updated on December 09, 2026 using the GitHub API</sub></p>
 <!-- STATS:END -->
