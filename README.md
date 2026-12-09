@@ -15,5 +15,13 @@
 </p>
 
 <!-- STATS:START -->
-_The stats will appear here as soon as the automatic update has run for the first time._
+<p align="center"><img src="stats.svg" alt="My GitHub in numbers" width="100%"></p>
+
+### 🚀 What I've been working on
+
+| Repository | Language | ⭐ | 🐛 | Updated |
+|---|---|:-:|:-:|---|
+| [**sophierinsma**](https://github.com/sophierinsma/sophierinsma) | <img src="https://img.shields.io/badge/-Python-3572A5?style=flat-square" alt="Python"> | 0 | 0 | just now |
+
+<sub>🤖 Automatically updated on December 09, 2026 using the GitHub API</sub>
 <!-- STATS:END -->

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170">
+  <style>
+    .title { font: 700 20px 'Segoe UI', system-ui, sans-serif; fill: url(#gradient); }
+    .num { font: 700 28px 'Segoe UI', system-ui, sans-serif; fill: #e6edf3; }
+    .label { font: 400 14px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+    .tile { opacity: 0; animation: fadeIn 0.6s ease forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  </style>
+  <defs>
+    <linearGradient id="gradient" x1="0" x2="1">
+      <stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#3fb9a2"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="170" rx="18" fill="#0d1117"/>
+  <text x="20" y="38" class="title">My GitHub in numbers</text>
+    <g class="tile" style="animation-delay:0.00s">
+      <rect x="20" y="58" width="168" height="92" rx="14" fill="#161b22" stroke="#30363d"/>
+      <text x="38" y="102" class="num">📦 1</text>
+      <text x="38" y="130" class="label">repositories</text>
+    </g>
+    <g class="tile" style="animation-delay:0.15s">
+      <rect x="204" y="58" width="168" height="92" rx="14" fill="#161b22" stroke="#30363d"/>
+      <text x="222" y="102" class="num">⭐ 0</text>
+      <text x="222" y="130" class="label">stars</text>
+    </g>
+    <g class="tile" style="animation-delay:0.30s">
+      <rect x="388" y="58" width="168" height="92" rx="14" fill="#161b22" stroke="#30363d"/>
+      <text x="406" y="102" class="num">🐛 0</text>
+      <text x="406" y="130" class="label">open issues &amp; PRs</text>
+    </g>
+    <g class="tile" style="animation-delay:0.45s">
+      <rect x="572" y="58" width="168" height="92" rx="14" fill="#161b22" stroke="#30363d"/>
+      <text x="590" y="102" class="num">🍴 0</text>
+      <text x="590" y="130" class="label">forks</text>
+    </g>
+</svg>
