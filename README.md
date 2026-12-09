@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=A371F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+Sophie+%F0%9F%91%8B;I+build+websites+and+apps;Always+learning+something+new+%F0%9F%9A%80" alt="Hi! I'm Sophie">
+</p>
 
-<!--
-**sophierinsma/sophierinsma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 About me
 
-Here are some ideas to get you started:
+- 🔭 I'm working on websites and a point-of-sale system
+- 🌱 I'm learning to code
+- ⚡ Fun fact: this page updates itself every day!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" alt="My tools">
+</p>
+
+<!-- STATS:START -->
+_The stats will appear here as soon as the automatic update has run for the first time._
+<!-- STATS:END -->
