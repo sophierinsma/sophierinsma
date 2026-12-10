@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="162" viewBox="0 0 380 162">
+  <style>
+    text { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .title { font-size: 22px; font-weight: 700; fill: url(#gradient); }
+    .num { font-size: 28px; font-weight: 700; fill: #e6edf3; }
+    .label { font-size: 14px; fill: #8b949e; }
+    .body { font-size: 16px; fill: #c9d1d9; }
+    .name { font-size: 17px; font-weight: 700; fill: url(#gradient); }
+    .desc { font-size: 14px; fill: #c9d1d9; }
+    .meta { font-size: 13px; fill: #8b949e; }
+    .fade { opacity: 0; animation: fadeIn 0.6s ease forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  </style>
+  <defs>
+    <linearGradient id="gradient" x1="0" x2="1">
+      <stop offset="0" stop-color="#a371f7"/><stop offset="1" stop-color="#3fb9a2"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="162" rx="0" fill="#0d1117"/>
+  <g class="fade" style="animation-delay:0.00s">
+    <rect x="10" y="1" width="360" height="148" rx="16" fill="#161b22" stroke="#30363d"/>
+    <text x="30" y="38" class="name">truckers-app</text>
+    <text x="30" y="68" class="desc">No description yet</text>
+    <circle cx="35" cy="123" r="5" fill="#3178c6"/><text x="46" y="128" class="meta">TypeScript</text><text x="133" y="128" class="meta" style="fill:#e3b341">⭐ 0</text><text x="175" y="128" class="meta" style="fill:#f78166">🐛 0</text><text x="217" y="128" class="meta">Updated 4 hours ago</text>
+  </g>
+</svg>

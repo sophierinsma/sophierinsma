@@ -20,7 +20,7 @@
   <text x="20" y="38" class="title">📊 My GitHub in numbers</text>
   <g class="fade" style="animation-delay:0.00s">
     <rect x="20" y="58" width="168" height="92" rx="14" fill="#161b22" stroke="#30363d"/>
-    <text x="38" y="102" class="num">📦 1</text>
+    <text x="38" y="102" class="num">📦 2</text>
     <text x="38" y="130" class="label">repositories</text>
   </g>
   <g class="fade" style="animation-delay:0.15s">

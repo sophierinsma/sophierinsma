@@ -10,8 +10,9 @@
 <p align="center"><img src="images/heading-repos.svg" alt="What I've been working on" width="100%"></p>
 
 <p align="center">
+<a href="https://github.com/sophierinsma/truckers-app"><img src="images/repo-truckers-app.svg" alt="truckers-app" width="49%"></a>
 <a href="https://github.com/sophierinsma/sophierinsma"><img src="images/repo-sophierinsma.svg" alt="sophierinsma" width="49%"></a>
 </p>
 
-<p align="center"><sub>🤖 Automatically updated on December 09, 2026 using the GitHub API</sub></p>
+<p align="center"><sub>🤖 Automatically updated on December 10, 2026 using the GitHub API</sub></p>
 <!-- STATS:END -->
