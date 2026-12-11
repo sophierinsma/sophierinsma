@@ -21,6 +21,6 @@
     <rect x="10" y="1" width="360" height="148" rx="16" fill="#161b22" stroke="#30363d"/>
     <text x="30" y="38" class="name">truckers-app</text>
     <text x="30" y="68" class="desc">No description yet</text>
-    <circle cx="35" cy="123" r="5" fill="#3178c6"/><text x="46" y="128" class="meta">TypeScript</text><text x="133" y="128" class="meta" style="fill:#e3b341">⭐ 0</text><text x="175" y="128" class="meta" style="fill:#f78166">🐛 0</text><text x="217" y="128" class="meta">Updated 4 hours ago</text>
+    <circle cx="35" cy="123" r="5" fill="#3178c6"/><text x="46" y="128" class="meta">TypeScript</text><text x="133" y="128" class="meta" style="fill:#e3b341">⭐ 0</text><text x="175" y="128" class="meta" style="fill:#f78166">🐛 0</text><text x="217" y="128" class="meta">Updated 12 hours ago</text>
   </g>
 </svg>
