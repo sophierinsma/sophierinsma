@@ -14,5 +14,5 @@
 <a href="https://github.com/sophierinsma/truckers-app"><img src="images/repo-truckers-app.svg" alt="truckers-app" width="49%"></a>
 </p>
 
-<p align="center"><sub>🤖 Automatically updated on December 25, 2026 using the GitHub API</sub></p>
+<p align="center"><sub>🤖 Automatically updated on December 26, 2026 using the GitHub API</sub></p>
 <!-- STATS:END -->
